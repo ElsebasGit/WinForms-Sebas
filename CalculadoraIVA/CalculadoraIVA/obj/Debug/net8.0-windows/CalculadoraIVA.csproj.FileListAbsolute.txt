@@ -1,0 +1,16 @@
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\bin\Debug\net8.0-windows\CalculadoraIVA.exe
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\bin\Debug\net8.0-windows\CalculadoraIVA.deps.json
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\bin\Debug\net8.0-windows\CalculadoraIVA.runtimeconfig.json
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\bin\Debug\net8.0-windows\CalculadoraIVA.dll
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\bin\Debug\net8.0-windows\CalculadoraIVA.pdb
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\obj\Debug\net8.0-windows\CalculadoraIVA.Form1.resources
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\obj\Debug\net8.0-windows\CalculadoraIVA.csproj.GenerateResource.cache
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\obj\Debug\net8.0-windows\CalculadoraIVA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\obj\Debug\net8.0-windows\CalculadoraIVA.AssemblyInfoInputs.cache
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\obj\Debug\net8.0-windows\CalculadoraIVA.AssemblyInfo.cs
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\obj\Debug\net8.0-windows\CalculadoraIVA.csproj.CoreCompileInputs.cache
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\obj\Debug\net8.0-windows\CalculadoraIVA.dll
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\obj\Debug\net8.0-windows\refint\CalculadoraIVA.dll
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\obj\Debug\net8.0-windows\CalculadoraIVA.pdb
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\obj\Debug\net8.0-windows\CalculadoraIVA.genruntimeconfig.cache
+C:\Users\sebastianordcha\OneDrive - Centre d'Estudis Monlau\Documents\MONLAU\2 DAM\Interficies\calculadora formulario\CalculadoraIVA\CalculadoraIVA\obj\Debug\net8.0-windows\ref\CalculadoraIVA.dll
